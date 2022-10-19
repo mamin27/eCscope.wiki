@@ -1,2 +1,2 @@
 # eCScope
-## Hardware Documentation [->](Hardware-Guide)
+## [Hardware Guide](Hardware-Guide)
